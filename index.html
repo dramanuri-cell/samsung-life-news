@@ -18,11 +18,47 @@
 </head>
 <body>
   <h1>📰 삼성생명 뉴스 게시판</h1>
-  <p>기준일: 2026년 12월 25일 | 총 3건 (스포츠 제외)</p>
+  <p>기준일: 2026년 12월 26일 | 총 9건 (스포츠 제외)</p>
   <button class="btn" onclick="downloadPDF()">📥 PDF 다운로드</button>
   <table id="news-table">
     <tr><th>날짜</th><th>언론사</th><th>제목</th><th>내용 요약</th></tr>
     
+        <tr>
+          <td style="white-space:nowrap">Sat, 26 Dec 2026</td>
+          <td style="white-space:nowrap;color:#666;font-size:13px">startuptoday.co.kr</td>
+          <td><a href="https://www.startuptoday.co.kr/news/articleView.html?idxno=823058" target="_blank">[기획] 28일 삼성전자 배당 막차 놓치면 끝?…배당락 이후 주목할 종목</a></td>
+          <td style="font-size:13px">고 연구원은 배당소득 분리과세 요건 유지와 삼성생명·삼성화재의 금융산업의 구조개선에 관한 법률(금산법)상 지분율 부담 등을 고려해 삼성전자의 기...</td>
+        </tr>
+        <tr>
+          <td style="white-space:nowrap">Sat, 26 Dec 2026</td>
+          <td style="white-space:nowrap;color:#666;font-size:13px">cbci.co.kr</td>
+          <td><a href="https://www.cbci.co.kr/news/articleView.html?idxno=639288" target="_blank">생명보험주 종목별 온도차…한화생명 3%대 상승, 미래에셋생명 9%대 하락</a></td>
+          <td style="font-size:13px">미래에셋생명이 9%대 하락한 반면 한화생명은 1%대 후반 올랐고, 삼성생명과 코리안리는 소폭 내림세를 기록했다. 미래에셋생명(085620)은 1...</td>
+        </tr>
+        <tr>
+          <td style="white-space:nowrap">Sat, 26 Dec 2026</td>
+          <td style="white-space:nowrap;color:#666;font-size:13px">econovill.com</td>
+          <td><a href="https://www.econovill.com/news/articleView.html?idxno=762282" target="_blank">[IT큐레이션] '크리스마스의 악몽' 네이버클라우드 공공 클라우드 해킹...</a></td>
+          <td style="font-size:13px">금융권에서는 한국은행과 신한은행, 삼성생명 등을 고객으로 확보한 상태다. 무엇보다 속도를 낸 분야는 국방이다. 군이 데이터와 AI의 통제권을 가...</td>
+        </tr>
+        <tr>
+          <td style="white-space:nowrap">Sat, 26 Dec 2026</td>
+          <td style="white-space:nowrap;color:#666;font-size:13px">머니투데이</td>
+          <td><a href="https://www.mt.co.kr/finance/2026/12/26/2026122215065483800" target="_blank">엔비디아 GPU 사들이는 보험사들…해킹대응부터 AI비서까지</a></td>
+          <td style="font-size:13px">삼성생명과 삼성화재는 빅데이터와 머신러닝 기술이 주목받던 2018년부터 엔비디아 GPU를 구매해 왔다. DB손해보험도 2019년부터 GPU를 직...</td>
+        </tr>
+        <tr>
+          <td style="white-space:nowrap">Sat, 26 Dec 2026</td>
+          <td style="white-space:nowrap;color:#666;font-size:13px">파이낸셜뉴스</td>
+          <td><a href="https://www.fnnews.com/news/202612251502439136" target="_blank">[이번주 증시는?] 5300선 문턱서 뒷걸음…산타랠리 실종된 답답한 증시</a></td>
+          <td style="font-size:13px">현대차와 삼성생명, 삼성물산도 큰 폭으로 오르며 지수 상승에 힘을 보탰다. 하지만 상승세는 오래가지 못했다. 22일 코스피는 외국인의 1조143...</td>
+        </tr>
+        <tr>
+          <td style="white-space:nowrap">Sat, 26 Dec 2026</td>
+          <td style="white-space:nowrap;color:#666;font-size:13px">xportsnews.com</td>
+          <td><a href="https://www.xportsnews.com/article/2232428" target="_blank">대충격! &quot;안세영 내가 2번 이겼다&quot; 中 왕즈이, 갑자기 여자복식 뛰었다...</a></td>
+          <td style="font-size:13px">'배드민턴 여제' 안세영(삼성생명·세계 1위)을 올해 유일하게 꺾었던 중국의 에이스 왕즈이(세계 2위)가 국내 대회에서 여자복식 종목에 출전해 ...</td>
+        </tr>
         <tr>
           <td style="white-space:nowrap">Sat, 26 Dec 2026</td>
           <td style="white-space:nowrap;color:#666;font-size:13px">dailian.co.kr</td>
@@ -47,7 +83,7 @@
       const el = document.getElementById('news-table');
       const opt = {
         margin: 10,
-        filename: '삼성생명뉴스_2026년 12월 25일.pdf',
+        filename: '삼성생명뉴스_2026년 12월 26일.pdf',
         image: { type: 'jpeg', quality: 0.98 },
         html2canvas: { scale: 2 },
         jsPDF: { unit: 'mm', format: 'a4', orientation: 'landscape' }
